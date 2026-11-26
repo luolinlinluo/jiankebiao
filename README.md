@@ -21,9 +21,9 @@
 
 ## 下载安装
 
-最新版本：**1.7.8**，安装包见右侧 [Releases](../../releases) 页面。
+最新版本：**1.7.8**，安装包见右侧 [Releases](https://github.com/luolinlinluo/jiankebiao/releases) 页面。
 
-1. 在 Releases 中下载 `简课表-1.7.8.apk`
+1. 在 Releases 中下载 `jiankebiao-1.7.8.apk`
 2. 手机上允许"安装未知来源应用"
 3. 安装后首次打开即可使用，无需注册
 
@@ -55,4 +55,4 @@ App 只申请了 6 项权限，全部与核心功能相关：
 
 ## 反馈
 
-使用中遇到问题或有建议，欢迎提 [Issue](../../issues)。
+使用中遇到问题或有建议，欢迎提 [Issue](https://github.com/luolinlinluo/jiankebiao/issues)。
