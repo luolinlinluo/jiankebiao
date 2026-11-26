@@ -21,9 +21,9 @@
 
 ## 下载安装
 
-最新版本：**1.7.8**，安装包见右侧 [Releases](https://github.com/luolinlinluo/jiankebiao/releases) 页面。
+最新版本：**1.9.4**，安装包见右侧 [Releases](https://github.com/luolinlinluo/jiankebiao/releases) 页面。
 
-1. 在 Releases 中下载 `jiankebiao-1.7.8.apk`
+1. 在 Releases 中下载 `jiankebiao-1.9.4.apk`
 2. 手机上允许"安装未知来源应用"
 3. 安装后首次打开即可使用，无需注册
 
